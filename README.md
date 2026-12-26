@@ -3,12 +3,6 @@
 Web tĩnh, người dùng tự nhập key Agnes AI (lưu trong trình duyệt của họ), tạo video bằng
 agnes-video-2.5-flash (miễn phí giới hạn thời gian), agnes-video-2.5 và agnes-video-3.0-preview (trả phí).
 
-## Đẩy lên GitHub Pages
-1. Tạo repo mới trên GitHub, đẩy toàn bộ thư mục này lên nhánh main.
-2. Vào repo > Settings > Pages > Source: Deploy from a branch > Branch: main / (root) > Save.
-3. Chờ 1-2 phút, web chạy tại https://<username>.github.io/<ten-repo>/
-Lưu ý: muốn gắn quảng cáo nghiêm túc nên mua domain riêng trỏ về GitHub Pages để file ads.txt nằm ở gốc domain.
-
 ## Chạy local
 - Windows: bấm đúp run_local.bat rồi mở http://localhost:8000
 - Mac/Linux: chạy ./run_local.sh
