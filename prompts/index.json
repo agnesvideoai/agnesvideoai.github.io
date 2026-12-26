@@ -1,0 +1,18 @@
+[
+  {
+    "file": "dong-vat.json",
+    "category": "dong-vat"
+  },
+  {
+    "file": "phong-canh.json",
+    "category": "phong-canh"
+  },
+  {
+    "file": "truyen.json",
+    "category": "truyen"
+  },
+  {
+    "file": "san-pham.json",
+    "category": "san-pham"
+  }
+]

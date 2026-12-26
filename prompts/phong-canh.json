@@ -1,0 +1,20 @@
+[
+  {
+    "id": "song-bien",
+    "title": "Sóng biển lúc hoàng hôn",
+    "category": "phong-canh",
+    "prompt": "Ocean waves rolling onto a sandy beach at sunset, golden light reflecting on water, seagulls in the distance, aerial drone shot slowly moving forward",
+    "seconds": "6",
+    "aspect_ratio": "16:9",
+    "video": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+  },
+  {
+    "id": "thanh-pho",
+    "title": "Thành phố tương lai ban đêm",
+    "category": "phong-canh",
+    "prompt": "Futuristic city at night with neon lights and flying vehicles, rain reflections on streets, cinematic cyberpunk atmosphere, camera gliding between skyscrapers",
+    "seconds": "6",
+    "aspect_ratio": "16:9",
+    "video": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4"
+  }
+]
