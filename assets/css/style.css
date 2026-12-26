@@ -21,7 +21,8 @@ button{background:#232a3d;color:#e8eaf2;border:1px solid #333b52;border-radius:1
 .lib-card{background:#0f1117;border:1px solid #262c3d;border-radius:12px;overflow:hidden}
 .lib-card video{width:100%;aspect-ratio:16/9;object-fit:cover;background:#000}
 .lib-card .body{padding:12px}.lib-card p{color:#9aa3b8;font-size:13px}
-.ad-slot{border:1px dashed #333b52;border-radius:12px;padding:18px;text-align:center;color:#5f6880;min-height:90px}
+.ad-slot{display:flex;justify-content:center;align-items:center;min-height:50px;overflow:hidden}
+.ad-native{display:block}
 details{margin-top:8px;color:#9aa3b8;font-size:14px}summary{cursor:pointer}
 .spin{display:inline-block;animation:r 1s linear infinite}@keyframes r{to{transform:rotate(360deg)}}
 .ad-side{display:none}

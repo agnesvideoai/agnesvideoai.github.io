@@ -7,9 +7,25 @@
 <!-- QUANG CAO: dan ma AdSense cua ban vao day khi duoc duyet, va dien client id trong assets/js/config.js -->
 </head><body>
 <main class="wrap">
-<aside class="ad-side ad-left"><!-- ma Adsterra 160x600 ben trai --></aside>
-<aside class="ad-side ad-right"><!-- ma Adsterra 160x600 ben phai --></aside>
-<div class="ad-slot" data-ad="top">Vị trí quảng cáo</div>
+<aside class="ad-side ad-left"><script>
+if (innerWidth >= 1280) {
+  atOptions = {'key':'9a5e8de11d4b1b3c49e20ebf5072a972','format':'iframe','height':600,'width':160,'params':{}};
+  document.write('<scr'+'ipt data-cfasync="false" src="https://bauval.org/22/9a5e8de11d4b1b3c49e20ebf5072a972"></scr'+'ipt>');
+}
+</script></aside>
+<aside class="ad-side ad-right"><script>
+if (innerWidth >= 1280) {
+  atOptions = {'key':'7a0ebe30c321bbb4f65e34a024c463ab','format':'iframe','height':300,'width':160,'params':{}};
+  document.write('<scr'+'ipt data-cfasync="false" src="https://bauval.org/22/7a0ebe30c321bbb4f65e34a024c463ab"></scr'+'ipt>');
+}
+</script></aside>
+<div class="ad-slot ad-top"><script>
+var _top = innerWidth >= 760
+  ? {key:'23cef1cf969647909d9ce57e17b14172', width:728, height:90}
+  : {key:'f873d68c305496ba2490b484c1b374ec', width:320, height:50};
+atOptions = {key:_top.key, format:'iframe', height:_top.height, width:_top.width, params:{}};
+document.write('<scr'+'ipt data-cfasync="false" src="https://bauval.org/22/'+_top.key+'"></scr'+'ipt>');
+</script></div>
 
 <section class="card">
 <label class="lbl">🔑 API Key Agnes AI</label>
@@ -81,13 +97,20 @@
 <a id="download" class="hidden" download="agnes-video.mp4" target="_blank" rel="noopener">⬇ Tải video về</a>
 </section>
 
-<div class="ad-slot" data-ad="middle">Vị trí quảng cáo</div>
+<div class="ad-slot"><script>
+  atOptions = {'key':'35c5c997a563ddd4806c8e83267d1294','format':'iframe','height':250,'width':300,'params':{}};
+</script>
+<script data-cfasync="false" src="https://bauval.org/22/35c5c997a563ddd4806c8e83267d1294"></script></div>
 
 <section class="card"><h2>Thư viện prompt</h2><div id="library" class="library"></div></section>
 
-<div class="ad-slot" data-ad="bottom">Vị trí quảng cáo</div>
+<div class="ad-slot ad-native">
+<script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/d2ffc6d348f65245fab273aa9a182e4a"></script>
+<div id="container-d2ffc6d348f65245fab273aa9a182e4a"></div>
+</div>
 <footer class="note"><a href="pages/huong-dan.html">Hướng dẫn lấy key</a> · <a href="pages/chinh-sach.html">Chính sách bảo mật</a></footer>
 </main>
 <script src="assets/js/config.js"></script>
 <script src="assets/js/app.js"></script>
+<script data-cfasync="false" src="https://bauval.org/14/47f35954202017ce11534acf07d7cea6"></script>
 </body></html>
